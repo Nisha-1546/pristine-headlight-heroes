@@ -1,0 +1,5 @@
+.deploy-site/
+.deploy-tools/
+.netlify/
+
+*.log
